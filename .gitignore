@@ -2,5 +2,4 @@
 __pycache__/
 *.pyc
 venv/
-models/best_model.pkl
 data/real_estate_data.xlsx
