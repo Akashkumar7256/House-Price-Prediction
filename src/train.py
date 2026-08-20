@@ -57,10 +57,10 @@ preprocessor = ColumnTransformer([
 ])
 
 model = RandomForestRegressor(
-    n_estimators=30,
-    max_depth=20,
+    n_estimators=10,
+    max_depth=15,
     random_state=42,
-    n_jobs=-1
+    n_jobs=1
 )
 
 pipeline = Pipeline([
